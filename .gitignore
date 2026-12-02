@@ -1,0 +1,25 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# Local SQLite databases (created by migrations at runtime)
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets / local env
+.env
+appsettings.*.local.json
+
+# IDE / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
