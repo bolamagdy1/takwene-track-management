@@ -1,0 +1,23 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #111827;
+  background: #fff;
+  line-height: 1.5;
+}
+
+a { color: #1d4ed8; }
+
+table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1rem; }
+th, td { text-align: left; padding: 0.55rem 0.75rem; border-bottom: 1px solid #e5e7eb; }
+th { font-size: 0.85rem; color: #4b5563; text-transform: uppercase; letter-spacing: 0.03em; }
+
+input, select, button { font: inherit; padding: 0.35rem 0.6rem; border-radius: 6px; border: 1px solid #d1d5db; }
+button { cursor: pointer; background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+select { text-transform: capitalize; }
+
+.muted { color: #6b7280; }
+.error { color: #b91c1c; }
